@@ -29,3 +29,6 @@ cd Smart-Sales-Forecaster
 pip install -r requirements.txt
 python generate_sales.py
 python app.py
+```
+##👨‍💻 المطوّر (Developer)
+حميد العذيب (Hamed Al-Otheeb) — AI & Data Analytics Engineering
